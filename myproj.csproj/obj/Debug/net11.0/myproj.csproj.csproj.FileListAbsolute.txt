@@ -1,0 +1,16 @@
+/Users/malohartemgmail.com/Documents/myproj.csproj/bin/Debug/net11.0/myproj.csproj
+/Users/malohartemgmail.com/Documents/myproj.csproj/bin/Debug/net11.0/myproj.csproj.deps.json
+/Users/malohartemgmail.com/Documents/myproj.csproj/bin/Debug/net11.0/myproj.csproj.runtimeconfig.json
+/Users/malohartemgmail.com/Documents/myproj.csproj/bin/Debug/net11.0/myproj.csproj.runtimeconfig.dev.json
+/Users/malohartemgmail.com/Documents/myproj.csproj/bin/Debug/net11.0/myproj.csproj.dll
+/Users/malohartemgmail.com/Documents/myproj.csproj/bin/Debug/net11.0/myproj.csproj.pdb
+/Users/malohartemgmail.com/Documents/myproj.csproj/obj/Debug/net11.0/myproj.csproj.GeneratedMSBuildEditorConfig.editorconfig
+/Users/malohartemgmail.com/Documents/myproj.csproj/obj/Debug/net11.0/myproj.csproj.AssemblyInfoInputs.cache
+/Users/malohartemgmail.com/Documents/myproj.csproj/obj/Debug/net11.0/myproj.csproj.AssemblyInfo.cs
+/Users/malohartemgmail.com/Documents/myproj.csproj/obj/Debug/net11.0/myproj.csproj.csproj.CoreCompileInputs.cache
+/Users/malohartemgmail.com/Documents/myproj.csproj/obj/Debug/net11.0/myproj.csproj.dll
+/Users/malohartemgmail.com/Documents/myproj.csproj/obj/Debug/net11.0/refint/myproj.csproj.dll
+/Users/malohartemgmail.com/Documents/myproj.csproj/obj/Debug/net11.0/myproj.csproj.pdb
+/Users/malohartemgmail.com/Documents/myproj.csproj/obj/Debug/net11.0/myproj.csproj.genruntimeconfig.cache
+/Users/malohartemgmail.com/Documents/myproj.csproj/obj/Debug/net11.0/ref/myproj.csproj.dll
+/Users/malohartemgmail.com/Documents/myproj.csproj/obj/Debug/net11.0/myproj.c.25204B41.Up2Date
